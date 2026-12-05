@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bookfinder.netlify.app/sitemap.xml
